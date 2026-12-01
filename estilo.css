@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap');
+:root{--navy:#0B1B3F;--azul:#1E3A8A;--cian:#06B6D4;--magenta:#D6007E;--texto:#1F2937;--suave:#6B7280;--borde:#E5E7EB}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--texto);line-height:1.65;background:#F8FAFC}
+header{background:var(--navy);color:#fff;padding:20px 24px}
+.marca{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:22px;letter-spacing:.5px;text-decoration:none;color:#fff}
+.marca span{color:var(--magenta)}
+nav{margin-top:10px;display:flex;flex-wrap:wrap;gap:14px;font-size:14px}
+nav a{color:#CBD5E1;text-decoration:none}
+nav a[aria-current]{color:#fff;border-bottom:2px solid var(--cian)}
+main{max-width:820px;margin:0 auto;padding:32px 20px 60px;background:#fff;min-height:70vh}
+h1{font-family:'Space Grotesk',sans-serif;color:var(--navy);font-size:clamp(26px,5vw,34px);line-height:1.2;margin:0 0 6px}
+h2{font-family:'Space Grotesk',sans-serif;color:var(--azul);font-size:20px;margin:32px 0 8px}
+.fecha{color:var(--suave);font-size:14px;margin-bottom:24px}
+table{width:100%;border-collapse:collapse;font-size:14px;margin:12px 0}
+th,td{border:1px solid var(--borde);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:#F1F5F9}
+.caja{background:#F1F5F9;border-left:4px solid var(--cian);padding:14px 16px;border-radius:6px;margin:16px 0}
+.tarjetas{display:grid;gap:14px;margin-top:20px}
+.tarjetas a{display:block;padding:18px;border:1px solid var(--borde);border-radius:10px;text-decoration:none;color:var(--texto)}
+.tarjetas a strong{color:var(--azul);font-family:'Space Grotesk',sans-serif;font-size:18px}
+a{color:var(--azul)}
+footer{text-align:center;color:var(--suave);font-size:13px;padding:24px}
+@media(max-width:640px){table,thead,tbody,tr,th,td{display:block}thead{display:none}td{border:none;border-bottom:1px solid var(--borde)}td::before{content:attr(data-label);display:block;font-weight:600;font-size:12px;color:var(--suave);text-transform:uppercase;letter-spacing:.3px}td:last-child{border-bottom:none}tr{border:1px solid var(--borde);border-radius:8px;margin-bottom:10px}}
